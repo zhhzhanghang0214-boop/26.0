@@ -1,0 +1,7 @@
+{
+  "name": "智能花盆管家",
+  "description": "Smart Flowerpot Manager PWA - Monitor and control your plants remotely.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
